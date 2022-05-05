@@ -14,8 +14,8 @@ not placed in a scene where events are fired, there will be an error.
 
 ### EventSystem.Current
 - \<EventSystem>
-Static method that gets the instance of the event system. It May not exist in the 
-awake function context.
+Static property that gets the instance of the event system. It May not exist in the 
+awake function context or if an EventSystem MonoBehavior does not exist in the scene.
 
 ### eventSystem.RegisterEventListener\<T>(Action\<T> listener)
 - Arguments 
